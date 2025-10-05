@@ -1,0 +1,12 @@
+function getRandomNumber(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+function getRandomFloat(min, max) {
+    return Math.random() * (max - min) + min;
+}
+
+console.log("Random between 1-6:", getRandomNumber(1, 6)); 
+console.log("Random between 10-20:", getRandomNumber(10, 20));
+console.log("Random float between 0-5:", getRandomFloat(0, 5));
+console.log("Random float between 1.5-3.5:", getRandomFloat(1.5, 3.5));
